@@ -237,3 +237,15 @@ Nesta aula, você aprendeu:
 - Como **instanciar objetos** e **chamar seus métodos**.
 
 Esses conceitos são fundamentais para construir sistemas mais completos e jogos interativos usando Python e Programação Orientada a Objetos.
+
+---
+
+## Diagramas UML
+
+### Diagrama de Classes
+![Diagrama de Classes](https://raw.githubusercontent.com/lfernandoetec/pythonrpg/main/uml/aula2/class.png)
+
+### Diagrama de Objetos
+![Diagrama de Objetos](https://raw.githubusercontent.com/lfernandoetec/pythonrpg/main/uml/aula2/object.png)
+
+---
