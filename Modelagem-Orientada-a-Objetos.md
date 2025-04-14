@@ -115,3 +115,13 @@ Durante a aula, os alunos criaram seus próprios personagens seguindo esta estru
 Essa prática teve como objetivo **estimular o pensamento abstrato**, mostrando como os conceitos de POO podem ser aplicados à criação de elementos de um jogo.
 
 ---
+
+## Diagramas UML
+
+### Diagrama de Classes
+![Diagrama de Classes](https://raw.githubusercontent.com/lfernandoetec/pythonrpg/main/uml/aula1/class.png)
+
+### Diagrama de Objetos
+![Diagrama de Objetos](https://raw.githubusercontent.com/lfernandoetec/pythonrpg/main/uml/aula1/object.png)
+
+---
