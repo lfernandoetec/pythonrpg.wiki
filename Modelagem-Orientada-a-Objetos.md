@@ -6,6 +6,28 @@ Nesta aula, nosso objetivo foi **compreender os conceitos fundamentais da Progra
 
 ---
 
+## 🔸 Abstração
+
+A **abstração** é um dos pilares fundamentais da Programação Orientada a Objetos (POO). Ela consiste na **capacidade de representar os elementos essenciais de um objeto**, ignorando os detalhes irrelevantes para o contexto do problema.
+
+No nosso jogo de RPG, usamos abstração para representar personagens complexos do mundo real (ou da imaginação) como estruturas simplificadas com **atributos e métodos**. Não precisamos descrever tudo sobre um personagem — como seu histórico completo, seus gostos pessoais ou seu tamanho de armadura — apenas o que é relevante para a lógica do jogo.
+
+### ✨ Aplicando Abstração no RPG
+
+Ao modelarmos personagens como “Robertão PernaDura”, “Isa Beladona da Ametista” ou “João Paulada”, realizamos um processo de abstração ao selecionar:
+
+- **Atributos essenciais**: como força, inteligência, agilidade, vida e magia — que são importantes para as batalhas.
+- **Comportamentos principais**: como `ataque_suicida()`, `cura_iii()` ou `proteção()` — que definem como o personagem interage no jogo.
+
+Esses elementos são suficientes para representar o **funcionamento** do personagem dentro do sistema, sem a necessidade de detalhar tudo o que ele é.
+
+> 🧠 Por exemplo:  
+> Ao criarmos um objeto do tipo `Barbaro`, definimos seus atributos de combate e suas habilidades — e não como ele foi criado, qual seu passado, ou como ele aprendeu a usar um machado.
+
+Essa simplificação é importante para que o código **fique mais limpo, claro e focado naquilo que realmente importa para o funcionamento do programa**.
+
+---
+
 ## 🧱 1. O que é Programação Orientada a Objetos?
 
 A **Programação Orientada a Objetos (POO)** é um paradigma de programação que organiza o código em torno de **objetos**, que são instâncias de **classes**. Esse modelo se inspira no mundo real, onde tudo pode ser representado como objetos que possuem características e que realizam ações.
