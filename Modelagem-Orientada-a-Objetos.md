@@ -74,6 +74,7 @@ Esses métodos representam o **comportamento do objeto**, ou seja, o que ele pod
 A **instância** é a concretização de uma classe. Quando criamos um personagem específico com seus próprios valores e ações, estamos instanciando a classe correspondente.
 
 > Exemplo: `Isa Beladona da Ametista` é uma instância da classe `Bruxa`.
+
 > Exemplo:  `Robertão PernaDura` é uma instância da classe `Barbaro`.
 
 ---
