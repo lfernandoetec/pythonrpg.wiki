@@ -412,3 +412,13 @@ O uso de `super()` e da sobrescrita de métodos nos possibilita criar sistemas m
 Na próxima aula, seguiremos com os conceitos de **polimorfismo**, **encapsulamento** e **interações entre personagens**.
 
 ---
+
+## Diagramas UML
+
+### Diagrama de Classes
+![Diagrama de Classes](https://raw.githubusercontent.com/lfernandoetec/pythonrpg/main/uml/aula3/class.png)
+
+### Diagrama de Objetos
+![Diagrama de Objetos](https://raw.githubusercontent.com/lfernandoetec/pythonrpg/main/uml/aula3/object.png)
+
+---
