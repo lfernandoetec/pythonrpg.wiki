@@ -79,3 +79,8 @@ class Jogo:
 | Composição   | ✅           | ✅         | ❌                     | Personagem e Inventário       |
 | Agregação    | ✅           | ✅         | ✅                     | Loja e Item                   |
 | Dependência  | ❌           | ❌         | ✅                     | Jogo e Calculadora (temporário) |
+
+## Diagramas UML
+
+### Relacionamentos Entre Classes
+![Relacionamentos Entre Classes](https://raw.githubusercontent.com/lfernandoetec/pythonrpg/main/uml/associacao/associacao.png)
