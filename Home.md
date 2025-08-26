@@ -7,7 +7,7 @@
 - Aula 1 — Modelagem Orientada a Objetos  
   - [[Modelagem Orientada a Objetos]]
 - Aula 2 — Implementando a classe Jogador  
-  - [[Implementando a Classe `Jogador` em Python]]
+  - [[Implementando a Classe Jogador em Python]]
 - Aula 3 — Herança em POO  
   - [[Herança em Programação Orientada a Objetos com Python]]
 - Aula 4 — Encapsulamento  
